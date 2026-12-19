@@ -1,0 +1,272 @@
+/* Local display font */
+@font-face {
+    font-family: "Lobster";
+    src: url("images/Lobster-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+
+/* Page defaults */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff7e8;
+    color: #30241e;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.5;
+}
+
+/* Header and navigation */
+header {
+    background: #a52b22;
+    color: white;
+    padding: 16px 20px;
+}
+
+.header-content {
+    max-width: 960px;
+    margin: auto;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.brand {
+    display: block;
+}
+
+.brand img {
+    display: block;
+    width: 210px;
+    height: auto;
+}
+
+nav {
+    position: absolute;
+    right: 24px;
+    display: flex;
+    gap: 152px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover, nav a.active {
+    text-decoration: underline;
+}
+
+/* Main content and welcome banner */
+main {
+    max-width: 960px;
+    margin: auto;
+    padding: 24px 20px;
+}
+
+h1, h2, h3 {
+    color: #87251d;
+    font-family: "Lobster", "Segoe Script", cursive;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+section {
+    margin-bottom: 28px;
+}
+
+.hero > a {
+    display: block;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.hero-actions {
+    margin-top: 14px;
+    text-align: center;
+}
+
+/* Offers and menu items */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card, .menu-list li {
+    background: white;
+    border: 1px solid #e5cbb0;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.card {
+    flex: 1 1 180px;
+}
+
+.card img, .menu-list img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.card h3, .card p, .menu-list p {
+    margin: 0 0 6px;
+}
+
+.offer-prices {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.offer-prices s {
+    color: #68605a;
+}
+
+.offer-prices strong {
+    color: #196b3a;
+}
+
+.discount {
+    background: #e4f2e7;
+    color: #195b32;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 0.8rem;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.menu-list li {
+    flex: 0 0 calc((100% - 32px) / 3);
+    padding: 12px;
+}
+
+.menu-list span {
+    color: #87251d;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+/* Form and buttons */
+form {
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bba895;
+    border-radius: 5px;
+    font: inherit;
+    background: white;
+}
+
+button, .button {
+    background: #a52b22;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.button {
+    display: inline-block;
+}
+
+.hero-actions .button {
+    padding: 5px 20px;
+    border-radius: 999px;
+    font-family: "Lobster", "Segoe Script", cursive;
+    font-size: 1rem;
+}
+
+button {
+    margin-top: 8px;
+}
+
+#message {
+    font-weight: bold;
+    color: #87251d;
+}
+
+/* Footer and small screens */
+footer {
+    background: #a52b22;
+    color: white;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.footer-slice {
+    width: 23px;
+    height: auto;
+    transform: rotate(66deg);
+}
+
+@media (max-width: 880px) {
+    nav {
+        gap: clamp(24px, 12vw, 100px);
+    }
+}
+
+@media (max-width: 720px) {
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        position: static;
+        width: 100%;
+        justify-content: flex-end;
+        gap: 24px;
+    }
+
+    .menu-list li {
+        flex-basis: calc((100% - 16px) / 2);
+    }
+}
+
+@media (max-width: 540px) {
+    .brand img {
+        width: 180px;
+    }
+
+    .menu-list li {
+        flex-basis: 100%;
+    }
+}

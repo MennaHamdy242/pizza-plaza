@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Plaza | Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Restaurant name and navigation -->
+    <header>
+        <div class="header-content">
+            <a class="brand" href="index.html">
+                <img src="images/pizza-plaza-logo.png" alt="Pizza Plaza Home" width="720" height="206">
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a class="active" href="order.html">Order</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- Order form -->
+        <section>
+            <h1>Order Form</h1>
+            <form id="order-form">
+                <label for="customer-name">Customer Name</label>
+                <input id="customer-name" type="text" required>
+                <label for="phone">Phone Number</label>
+                <input id="phone" type="tel" required>
+                <label for="item">Food Item</label>
+                <select id="item">
+                    <option value="8">Margherita Deal - $8</option>
+                    <option value="10">Pepperoni Deal - $10</option>
+                    <option value="11">Veggie - $11</option>
+                    <option value="4">Garlic Bread Deal - $4</option>
+                    <option value="4">Brownie - $4</option>
+                </select>
+                <label for="quantity">Quantity</label>
+                <input id="quantity" type="number" min="1" step="1" value="1" required>
+                <label for="notes">Additional Notes (optional)</label>
+                <textarea id="notes" rows="3"></textarea>
+                <button type="submit">Submit Order</button>
+            </form>
+            <p id="message"></p>
+        </section>
+    </main>
+    <!-- Copyright -->
+    <footer>
+        <span>© 2026 Pizza Plaza</span>
+        <img class="footer-slice" src="images/footer-pizza.png" alt="" width="139" height="160">
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
